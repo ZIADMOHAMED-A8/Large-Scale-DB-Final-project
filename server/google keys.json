@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "lsdb-analysis",
+  "private_key_id": "3bc888786d104f50b1a22212800cdb639e12218a",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCYNcYI/tTtYRp4\nUQBg5n5c0/EowydU+rfHnuTKeQ5UJ8u1Pz3RsaZe3AozYRczqJnt03sJ5rSfi8f5\n8VptSSm8v6a5+CT7Ai6sC+iS92IYIOcWHGtyxg1uaiKmuiXDi2bLUTABTK0zyZs2\nf5PtkfHaUEPclKLYMxKQPng4Hm+8dTH7bhIHbpRLNiuepaGfv1mWzW7xg2LOurit\n0ZNEDaKbz3jFXgu2PJHgnHg1wY+WfB4n4GV4Nsg4xpFdhArMGdxyjXaCn6RkLEev\nP1Luu//7kTOYTxqcqPsbAYeXAcdQcNm5gwDO7z9i/L8iq3VlcHc0aqOIpjtMbvse\nQ5Rt1Um7AgMBAAECggEABelbaPtcvGDKbQ8tpesjJT/QsfXtD86HrL0YbbSzQG7Q\nk+2CMnllLhylrhvV5tpkKr8inDPVordZwPSwFREuXyJNEL6j0QvjUX306SBVMv1e\n0ZZbpfgt4Afx6JUk5P9ZCAnTL3m8OwgC0I8L6ReDU9NM5MLxFYHboAviZ2uR3g6F\nLZIyvOe0sEaQu1yQWa3X2kqJsAZtP12DMUkGfnHlPFIdLOGz1JpgxRcZroVpiD6D\nDUcOfDU3+GkWu9JjVhXLvgtok4nmtRPaQcNBPJzk7EQ8r0oySpYSYST7ZbXZ4JFC\n4QB6QUIz+wWxFLrAHO/5efvV+aRXxiGI00/Zzui3AQKBgQDJl/KwuHNfuMYHPgWQ\nrehVYTkj9vkE2bHPljbANU00ssiQFcDngwB6sVF3xv53pVJBLOyAywqmqfngLoQj\nD0kLYx2RQp+ptn5/8AWQQglvWdJaWxqOUo2U0dlDg3yVtVgg5ed4VPKhxpbLd72C\n535CqNemkC8mY20Jw3eigySq2wKBgQDBSe5ogY9ciUKUj5CKFMEA+jM0mBkw/KtR\ni1AEmCqrgho0BJzviNZwA3Rtsk5rdHHP/lyEMn/K5f5C/pw34ftpSB0Gep8Q6G0T\nfGzR12VNVIU5K1kiAJUzZ+5Hj3BQvgy1YWrt0RtVm/Y8G3UryOZuAw+SnQr8ypGr\nq7nc2npioQKBgFX6X0Btuo81sAfAtQDqmu9nIsaq+7PM4OAnMbyyPvZd1dpV3Msg\nfSDW5WcPUNJYiQdREKExd55zWiX50NNfHokjwaWFY7EvKy6HgOfwsjNyfJuaxW2z\n2byB74ay2nzDNg3538nbeQv0NbYboJDnCFuHxUm9rs5Rk1yZqDmAczAHAoGBAIGW\n8ruoWZi+AiCeXFbncTsZhGk3rHQWgzoJwB1EdB9G/BByI1HJmZPCDTZavI74pDHC\nJP8Q6HL9XkpGcDBbV3cPvT4RykHIwxC0dDUAR8/f4e4hbQIKB/5OKQhbV/8aXGTj\nKpDFiKEODrnf4t/3Mt8BOFig57PykFXbraIv7KvhAoGAVyit4PBjLZUvoUEbwwVl\nHt+IbmpBvfgHetfLeg1NM60iCBoOjfEtikNITXnAsW0oomETPTgJKsrSP+ghI0oW\nwpdrNBcXVushoZaXPl3lJDbgQnrATskPQOVslabFoQoNNq6Nts8b6CZFAtR54a2I\nnvKf5ViJY/ug70TjmwVbOmI=\n-----END PRIVATE KEY-----\n",
+  "client_email": "lsdb-736@lsdb-analysis.iam.gserviceaccount.com",
+  "client_id": "116139606421251043638",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/lsdb-736%40lsdb-analysis.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
